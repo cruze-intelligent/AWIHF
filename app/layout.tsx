@@ -6,6 +6,7 @@ import { Footer } from "@/components/layout/Footer";
 import { PreviewBanner } from "@/components/layout/PreviewBanner";
 import { organizationProfile } from "@/lib/config/organization";
 import { draftMode } from "next/headers";
+import { Analytics } from '@vercel/analytics/next';
 
 const inter = Inter({ subsets: ["latin"], variable: "--font-inter" });
 const siteUrl = organizationProfile.url;
@@ -167,6 +168,7 @@ export default async function RootLayout({
         <Navbar />
         <main id="main-content" className="flex-grow">{children}</main>
         <Footer />
+        <Analytics />
       </body>
     </html>
   );
