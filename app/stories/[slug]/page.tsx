@@ -27,7 +27,9 @@ export async function generateMetadata(props: StoryDetailProps): Promise<Metadat
   }
 
   return {
-    title: `${story.title} | AWIHF Impact Story`,
+    title: {
+      absolute: `${story.title} | AWIHF Impact Story`,
+    },
     description: story.excerpt,
     alternates: {
       canonical: `/stories/${story.slug}`,
@@ -36,6 +38,17 @@ export async function generateMetadata(props: StoryDetailProps): Promise<Metadat
       title: story.title,
       description: story.excerpt,
       url: `/stories/${story.slug}`,
+      images: [
+        {
+          url: story.image,
+          alt: story.title,
+        },
+      ],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: story.title,
+      description: story.excerpt,
       images: [
         {
           url: story.image,

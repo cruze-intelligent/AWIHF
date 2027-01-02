@@ -43,6 +43,18 @@ export const metadata: Metadata = {
       },
     ],
   },
+  twitter: {
+    card: 'summary_large_image',
+    title: 'Abwoch Medical Outreach Report 2026 | AWIHF',
+    description:
+      'Explore the complete report from AWIHF 3 July 2026 medical outreach at Abwoch Health Centre III, Omoro District. Reaching 301 community members across five essential health services.',
+    images: [
+      {
+        url: '/images/AWIHF-Abwoch.webp',
+        alt: 'AWIHF Abwoch Medical Outreach Report 2026',
+      },
+    ],
+  },
 };
 
 export default async function AbwochReportPage() {

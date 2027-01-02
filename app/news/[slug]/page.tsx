@@ -45,7 +45,9 @@ export async function generateMetadata(props: NewsDetailProps): Promise<Metadata
   const description = article.seoDescription || article.excerpt;
 
   return {
-    title: article.seoTitle || `${article.title} | AWIHF News`,
+    title: {
+      absolute: article.seoTitle || `${article.title} | AWIHF News`,
+    },
     description,
     alternates: {
       canonical: `/news/${article.slug}`,
@@ -63,6 +65,17 @@ export async function generateMetadata(props: NewsDetailProps): Promise<Metadata
       ],
       publishedTime: article.publishedAt,
       authors: [article.author],
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: article.title,
+      description,
+      images: [
+        {
+          url: seoImage,
+          alt: article.imageAlt || article.articleImageAlt || article.title,
+        },
+      ],
     },
   };
 }

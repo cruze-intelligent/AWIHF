@@ -13,6 +13,7 @@ const staticRoutes = [
   { path: '/contact', priority: 0.85 },
   { path: '/donate', priority: 0.85 },
   { path: '/impact/report', priority: 0.75 },
+  { path: '/impact/reports/abwoch-2026', priority: 0.75 },
   { path: '/mentorship', priority: 0.75 },
   { path: '/team', priority: 0.7 },
 ];
@@ -39,7 +40,6 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
 
   return routes.map((route) => ({
     url: `${siteUrl}${route.path}`,
-    lastModified: new Date(),
     changeFrequency: route.path === '' ? ('weekly' as const) : ('monthly' as const),
     priority: route.priority,
   }));

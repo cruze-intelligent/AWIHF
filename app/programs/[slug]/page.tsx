@@ -314,6 +314,17 @@ export async function generateMetadata(props: { params: Promise<{ slug: string }
           ]
         : undefined,
     },
+    twitter: {
+      card: 'summary_large_image',
+      title: `${program.title} | AWIHF`,
+      description: program.objective,
+      images: [
+        {
+          url: program.heroImage || '/images/AWIHF-social-share.jpg',
+          alt: program.title,
+        },
+      ],
+    },
   };
 }
 

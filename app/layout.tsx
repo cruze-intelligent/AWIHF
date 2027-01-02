@@ -70,10 +70,10 @@ export const metadata: Metadata = {
     locale: 'en_UG',
     images: [
       {
-        url: "/images/AWIHF logo.svg",
-        width: 800,
-        height: 800,
-        alt: "Acholi Women in Health Foundation Logo",
+        url: "/images/AWIHF-social-share.jpg",
+        width: 1200,
+        height: 630,
+        alt: "Acholi Women in Health Foundation field healthcare operations in Northern Uganda",
       }
     ]
   },
@@ -81,7 +81,7 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     title: 'Acholi Women in Health Foundation | AWIHF',
     description: organizationProfile.description,
-    images: ['/images/AWIHF logo.svg'],
+    images: ['/images/AWIHF-social-share.jpg'],
   }
 };
 
